@@ -6,7 +6,7 @@
     requirepass test123 注释掉，
 或者在redis
      @Bean
-    ```
+    `
 public RedisManager redisManager() {
         logger.info("create shiro redis manager, redis url is {} and port is {}",host,port);
         RedisManager redisManager = new RedisManager();
@@ -17,7 +17,7 @@ public RedisManager redisManager() {
 **        redisManager.setPassword("test123");** 设置密码
         return  redisManager;
     }
-    ```
+    `
  
 ## 如何启动redis
     sudo systemctl start redis
