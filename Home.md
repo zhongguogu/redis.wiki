@@ -1,4 +1,4 @@
-#shiro-redis遇到的问题
+# shiro-redis遇到的问题
 
 ##jredis java.net.ConnectException: Connection refused: connect
   java 链接redis失败
