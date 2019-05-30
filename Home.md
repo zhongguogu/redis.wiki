@@ -2,10 +2,12 @@
 ##jredis java.net.ConnectException: Connection refused: connect
   java 链接redis失败
 需要修改配置文件/etc/redis/redis.conf
-`bind 127.0.0.1
+`
+bind 127.0.0.1
 `
 修改成
-`bind 127.0.0.1 10.21.137.80
+`
+bind 127.0.0.1 10.21.137.80
 `
 ## NOAUTH Authentication required.
 需要将/etc/redis/redis.conf
