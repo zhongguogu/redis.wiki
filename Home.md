@@ -1,4 +1,5 @@
 #shiro-redis遇到的问题
+
 ##jredis java.net.ConnectException: Connection refused: connect
   java 链接redis失败
 需要修改配置文件/etc/redis/redis.conf
